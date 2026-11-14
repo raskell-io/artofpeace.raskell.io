@@ -16,6 +16,11 @@ description = "Build and verify the manuscript, pages, links, and discovery file
 depends = ["build"]
 run = ["mise exec zola@0.22.1 -- zola check --skip-external-links", "python3 scripts/check.py"]
 
+[tasks.social]
+description = "Draw a social card for every chapter in all three editions into static/social/ (needs Chrome; commit the PNGs)"
+depends = ["build"]
+run = "python3 scripts/social_cards.py"
+
 [tasks.indexnow]
 description = "Tell IndexNow the pages changed, once the live site serves this build (CI runs it on main)"
 run = "python3 scripts/indexnow.py"

@@ -4,6 +4,9 @@
 {% set locale_prefix = '' %}{% set book_file = 'data/book.json' %}{% set html_lang = lang %}{% if lang != 'en' %}{% set locale_prefix = lang ~ '/' %}{% set book_file = 'data/book.' ~ lang ~ '.json' %}{% endif %}{% if lang == 'zh' %}{% set html_lang = 'zh-Hans' %}{% endif %}
 {% set home_url = get_url(path=locale_prefix, trailing_slash=true) %}
 {% set social_file = 'social.png' %}{% if lang != 'en' %}{% set social_file = 'social.' ~ lang ~ '.png' %}{% endif %}
+{% set social_alt = t | get(key="Social image description") %}
+{#- Chapters, the opening, and the closing have their own card (scripts/social_cards.py, `mise run social`). -#}
+{% if page is defined and page.extra.book_index is defined %}{% set social_file = 'social/' ~ page.slug ~ '.png' %}{% if lang != 'en' %}{% set social_file = 'social/' ~ page.slug ~ '.' ~ lang ~ '.png' %}{% endif %}{% set social_alt = t | get(key="Chapter social image description") | replace(from="{title}", to=page.title) %}{% endif %}
 {% set book_data = load_data(path=book_file) %}
 {% set route = '' %}{% if page is defined %}{% set route = page.slug ~ '/' %}{% endif %}
 <!doctype html>
@@ -34,7 +37,7 @@
   <meta property="og:description" content="{{ page_description }}">
   <meta property="og:image" content="{{ get_url(path=social_file) }}">
   <meta property="og:image:type" content="image/png">
-  <meta property="og:image:alt" content="{{ t | get(key="Social image description") }}">
+  <meta property="og:image:alt" content="{{ social_alt }}">
   <meta property="book:author" content="{{ config.extra.author_url }}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -43,7 +46,7 @@
   <meta name="twitter:title" content="{{ page_title }}">
   <meta name="twitter:description" content="{{ page_description }}">
   <meta name="twitter:image" content="{{ get_url(path=social_file) }}">
-  <meta name="twitter:image:alt" content="{{ t | get(key="Social image description") }}">
+  <meta name="twitter:image:alt" content="{{ social_alt }}">
   <script type="application/json" id="reader-labels">{
   {% for key in ['Continue with {title} ↗', 'Storage is unavailable. Your place cannot be saved.', 'Storage is unavailable. Your choices apply to this page.', 'Saved place cleared.', 'This browser cannot clear the saved place.', 'Motion is off to match your device setting.', 'Quiet movement in illustrations. Turn off for stillness.', 'Your motion choice applies to this visit.'] %}{{ key | json_encode() | safe }}: {{ t | get(key=key) | json_encode() | safe }}{% if not loop.last %},{% endif %}{% endfor %}
   }</script>
@@ -68,7 +71,6 @@
       {% include "partials/languages.html" %}
       {% include "partials/settings.html" %}
     </nav>
-    <a class="author-brand header-brand" href="{{ config.extra.web_presence_url }}" aria-label="{{ t | get(key='Raskell · Raffael Schneider’s tech and development blog') }}">{% set brand_id = "raskell-header" %}{% include "partials/author-brand.html" %}</a>
   </header>
   <div class="reading-progress" aria-hidden="true"><span></span></div>
   <main id="main" tabindex="-1">{% block content %}{% endblock content %}</main>

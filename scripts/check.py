@@ -64,6 +64,8 @@ def normalize(text):
     return " ".join(text.replace("’", "'").replace("“", '"').replace("”", '"').replace("*", "").split())
 
 
+CHAPTER_SLUGS = {s["slug"] for s in json.loads((ROOT / "data" / "book.json").read_text())["sections"]}
+chapter_cards = set()
 pages = {path: Page(path.read_text()) for path in PUBLIC.rglob("*.html")}
 assert len(pages) == 55, f"Expected 55 HTML documents, found {len(pages)}"
 for path, page in pages.items():
@@ -80,6 +82,10 @@ for path, page in pages.items():
     if language != "en":
         assert page.schema[0]["translationOfWork"]["@id"] == base + "/#book"
     image_name = "social.png" if language == "en" else f"social.{language}.png"
+    slug = relative.parts[-2] if len(relative.parts) > 1 else ""
+    if slug in CHAPTER_SLUGS:
+        image_name = f"social/{slug}.png" if language == "en" else f"social/{slug}.{language}.png"
+        chapter_cards.add(image_name)
     assert page.metadata["og:image"] == f"{base}/{image_name}", f"{path}: incorrect social image"
     assert page.metadata["og:image:alt"], f"{path}: image description missing"
     assert 0 < len(page.metadata["description"]) <= 160, f"{path}: invalid description length"
@@ -148,7 +154,8 @@ assert (PUBLIC / "build.txt").read_text().strip(), "build.txt: commit stamp miss
 assert any(re.fullmatch(r"[0-9a-f]{32}\.txt", p.name) for p in PUBLIC.glob("*.txt")), "IndexNow key file missing"
 assert "## Contents" in (PUBLIC / "llms.txt").read_text()
 assert "## Licence" in (PUBLIC / "llms.txt").read_text()
-for image_name in ("social.png", "social.ko.png", "social.zh.png"):
+assert len(chapter_cards) == 3 * len(CHAPTER_SLUGS), "a chapter page is missing its social card"
+for image_name in ("social.png", "social.ko.png", "social.zh.png", *sorted(chapter_cards)):
     image_bytes = (PUBLIC / image_name).read_bytes()
     assert image_bytes.startswith(b"\x89PNG\r\n\x1a\n")
     assert int.from_bytes(image_bytes[16:20]) == 1200 and int.from_bytes(image_bytes[20:24]) == 630

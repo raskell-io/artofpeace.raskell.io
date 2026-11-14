@@ -129,5 +129,6 @@
   "English and translations": "英文与译本",
   "Book download note": "你可以<a href=\"{read}\">连续阅读全文</a>，单读一章，或下载一份 <a href=\"{copy}\" download>Markdown 副本</a>。连续阅读页面也提供打印布局。",
   "Book licence note": "本书文字版权为 © {year} Raffael Schneider，采用 <a href=\"{licence_url}\" rel=\"license\">{licence}</a> 许可发布。欢迎在非商业用途下署名并原样分享。翻译、改编或商业使用，请与我联系。",
-  "Social image description": "Raffael Schneider 著《和平之艺》：思想不同，也能共同生活。浅色封面上有太阳与地平线。"
+  "Social image description": "Raffael Schneider 著《和平之艺》：思想不同，也能共同生活。浅色封面上有太阳与地平线。",
+  "Chapter social image description": "Raffael Schneider 著《和平之艺》中的〈{title}〉，浅色页面上配有本章的线描插图。"
 }
