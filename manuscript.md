@@ -24,443 +24,443 @@ I do not expect to settle the meaning of peace. I hope to become more useful in 
 
 ### 1
 
-You may sit beneath the same tree and look toward different mountains. Offer shade without first requiring your neighbour to admire the view you have chosen. There is room beneath the branches for a disagreement neither of you will resolve.
+Two people may rest beneath one tree and look toward different mountains. Share the shade; do not charge your neighbour admiration for the view. Under the same branches there is room for a disagreement neither of you will settle.
 
 ### 2
 
-Ask what a quiet place permits. Can someone question its customs, refuse its demands, or depart without being pursued? Attend to the answer before you praise its tranquillity. Silence tells you little until you know what it costs to break it.
+A still pond may be calm, or it may be frozen. Before you praise a quiet place, ask whether anyone in it may question its customs, refuse its demands, or leave without being followed. Silence tells you nothing until you know the price of breaking it.
 
 ### 3
 
-Peace requires some agreements: that a refusal has meaning, that injury calls for an answer, that strength grants no ownership of another person. Beyond these necessities, leave space. A common life need not occupy the whole of anyone who enters it.
+A house needs a roof, not a ceiling in every room. Peace requires few agreements: that a refusal counts, that an injury is answered, that strength owns no one. Beyond these, leave the rooms open. A common life should not fill the whole of anyone who enters it.
 
 ### 4
 
-Begin with the people who bear the cost of an arrangement. Those who enjoy the quiet may not hear the labour that maintains it. Ask who swallows a grievance, who always yields, and who has ceased expecting to be consulted. Their answers belong in your account of how well things are going.
+The quiet of a house is kept by someone's labour. Before you call it peaceful, ask who swallows a grievance, who always yields, who has stopped expecting to be asked. Those who enjoy the calm rarely hear the work beneath it. Count their answers first.
 
 ### 5
 
-Attend to a small grievance while it can still be spoken plainly. When every complaint must become a crisis before anyone listens, people learn to bring crises. Give ordinary speech a hearing, and a person need not first become dangerous to be taken seriously.
+Answer the knock, and no one needs to break the door. Hear a small grievance while it can still be spoken plainly. Where only a crisis is heard, people learn to bring crises.
 
 ### 6
 
-You cannot promise that no one will ever cause harm. You can arrange for harm to be noticed, interrupted, and answered. Build with this modest ambition. Much suffering begins when people defend the perfection of an arrangement against the testimony of those living within it.
+No roof keeps out every storm; a good house knows where the water comes in. You cannot promise that no one will cause harm. You can arrange for harm to be noticed, interrupted, and answered. Much suffering begins when people defend a house as perfect against those inside it who say the roof leaks.
 
 ### 7
 
-There are disputes worth entering. To protect someone from coercion may disturb a comfortable peace. Ask what your intervention protects, what injury it may cause, and how it can end. The wish to avoid conflict does not release you from the care of another person.
+Some doors must be knocked on, even at night. To shield someone from coercion may disturb a comfortable peace. Ask what your stepping in protects, what it may injure, and how it will end. A wish to avoid conflict is no excuse for leaving another person alone with it.
 
 ### 8
 
-Let peace return something to those who keep it: an afternoon without vigilance, a friendship without calculation, time to make something that serves no quarrel.
+Let peace pay its keepers: an afternoon without watchfulness, a friendship without calculation, time to make something that serves no quarrel.
 
 ## II. On difference
 
 ### 1
 
-Do not make agreement the price of belonging. People may share a table while disagreeing about how a life should be lived. Establish what their conduct at the table requires. Leave their inward lives in their own keeping.
+A table needs manners, not one mind. Do not make agreement the price of a seat. Ask of people what their conduct at the table requires, and leave their inner lives in their own keeping.
 
 ### 2
 
-The dissenter need not become a visionary to deserve a hearing. Leave room for the person who is simply mistaken. You have stood there too.
+The dissenter need not be a visionary to deserve a hearing. Leave room for the one who is simply wrong. You have stood there too.
 
 ### 3
 
-When a group agrees quickly, ask each person what they noticed before the agreement formed. A quiet reservation can disappear beneath the relief of belonging. Make room for it while the decision is still open, especially when the most powerful person has already spoken.
+Agreement that comes too quickly may be the sound of a question swallowed. Before a decision closes, ask each person what they noticed first. A quiet doubt sinks easily beneath the relief of belonging, most of all when the strongest voice has already spoken.
 
 ### 4
 
-You owe a person consideration; you do not owe their claim your assent. Examine it. Ask for reasons. Offer yours without making the speaker's humiliation your reward. An argument can be severe in its scrutiny and careful with the person who has brought it.
+Weigh the claim, not the one who carries it. You owe a person consideration; you do not owe their claim your assent. Ask for reasons and give your own. Let your scrutiny be severe and your hands gentle: win the argument without taking the speaker's dignity as the prize.
 
 ### 5
 
-Do not require affection as proof of peaceful intent. Some people will live well beside you while keeping their distance. Let courtesy, reliable conduct, and a willingness to settle shared matters carry what intimacy cannot. A neighbour may remain a stranger without becoming a threat.
+A good neighbour may remain a stranger. Do not ask for affection as proof of peaceful intent. Courtesy, kept promises, and a willingness to settle what you share can carry what intimacy cannot. Distance is not hostility.
 
 ### 6
 
-Protect time and space in which people can think beyond the group. Let a person walk a little way with an unfamiliar thought before asking where it leads. Some questions need solitude before they can bear an audience.
+A seed needs dark soil before it meets the light. Give people time and space to think apart from the group, and let them walk a while with an unfamiliar thought before asking where it leads. Some questions must grow in private before they can stand in public.
 
 ### 7
 
-Difference does not relieve anyone of obligations they have freely undertaken. A shared workshop may require that its tools be returned and its dangers marked. Such requirements should answer to the work and the people affected. They need not extend into a prescribed way of life.
+A workshop may ask for its tools back; it may not ask for your soul. Being different does not cancel a promise freely made. Rules that serve the work and those it touches are fair; rules that prescribe a way of life are not.
 
 ### 8
 
-When two ways of living cannot share a particular space, seek an arrangement that preserves as much freedom as possible: different hours, different rooms, or a fair division of responsibilities. Sometimes people must part. Do not make the failure to live closely together a reason they must live as enemies.
+Some trees cannot share a pot, yet both may grow in one garden. When two ways of living cannot share a space, seek the arrangement that keeps the most freedom: other hours, other rooms, a fair division of tasks. Sometimes people must part. Failing to live close is no reason to live as enemies.
 
 ## III. On boundaries
 
 ### 1
 
-Know what you will defend, and make it known before anger speaks for you. An unspoken limit may feel obvious from within your own life. Another person approaches it from elsewhere. Where it is safe to do so, give them words before the encounter becomes a wound.
+A fence no one can see is found only by stumbling against it. Name what you will defend while your voice is still calm; anger names it badly, and too late. What is obvious from inside your house is invisible from the road. Where it is safe, give the stranger words before the meeting gives them a wound.
 
 ### 2
 
-Your body, attention, and private life are yours to govern. Your discomfort does not grant you the same authority over another person's conscience. Examine the reach of what you demand. If your protection requires that everyone think as you do, there will be no end to your territory.
+Your skin, your hours, your inner rooms: these are yours to keep. Another person's conscience is not, however loudly it disturbs you. Whoever is safe only where all think alike will build walls without end, and never live inside them.
 
 ### 3
 
-Consent belongs to a particular act, under particular conditions. Yesterday's welcome does not settle today's invitation. Allow people to alter the access they grant you. Where commitments must change, discuss the consequences without treating a former promise as ownership of the person who made it.
+A door opened yesterday is not open today. Consent is given to one act, in one season; let it be given again, or withheld. When a promise must change, speak plainly of what the change will cost. A promise is a debt, not a chain upon the one who made it.
 
 ### 4
 
-Distinguish an unwelcome opinion from a threat, and criticism from a campaign to make someone afraid. Look at conduct, repetition, power, and the ability to withdraw. Neither the claim of offence nor the claim of free inquiry can settle the matter by itself.
+The storm that rattles your shutters is not the hand that tries the lock. A word you dislike is not a threat; criticism is not a campaign to make someone afraid. To tell one from the other, ask what was done, how often, by whom, and whether the other can walk away.
 
 ### 5
 
-A shared boundary needs a shared hearing. The fence between two gardens cannot be placed by measuring from one doorway alone. Walk the ground together. Notice the old path, the shade, the water that passes beneath the proposed division. Hear those whose lives the boundary will alter. When agreement fails, seek a fair means of deciding that neither party alone controls.
+Two gardens, one fence. Measured from one doorway, it will always fall on the neighbour's side. Walk the ground together: find the old path, the shade, the water running beneath the line you mean to draw, and hear everyone whose life it will cross. When you cannot agree, let the line be drawn by a hand that neither of you holds.
 
 ### 6
 
-Explain the purpose of a rule, the conduct it addresses, and how a mistaken judgment may be challenged. A boundary that moves whenever its keeper is displeased teaches vigilance rather than respect. People should be able to discover what is required without studying the keeper's moods.
+A rule that moves with its keeper's temper teaches people to watch the keeper, not the rule. Say what the rule is for, what it forbids, and how a wrong judgment may be appealed. Let anyone find the boundary by reading it, not by reading your face.
 
 ### 7
 
-When a boundary is crossed, protect what is at risk. Use the restraint sufficient to stop the intrusion, and examine it as circumstances change. An offence does not give you an unlimited claim upon the offender. Anger often asks for more territory than safety requires.
+When the wall is breached, mend the breach; do not march on your neighbour's house. Use the force that stops the harm, and no more, and weigh it again as things change. An offence gives you a claim, not a kingdom. Anger always asks for more land than safety needs.
 
 ### 8
 
-Keep a gate where a gate is possible. People change, needs change, and an old boundary may outlive its purpose. Review it without shame. You may also find that it remains necessary. An open heart does not oblige you to leave an unsafe door unlocked.
+Build your wall with a gate in it. The wall is for the night you fear; the gate is for the morning you cannot yet see. People change, needs change, and a boundary may outlive its reason. A gate is not an open door: keep it shut if you must, and be glad it is there.
 
 ## IV. On strength
 
 ### 1
 
-Cultivate enough strength to protect a refusal. This may mean learning a skill, setting something aside, finding allies, or building a means of leaving. A choice becomes more real when a person can survive the displeasure of someone who would rather choose for them.
+A no that cannot be defended is only a hope. Gather enough strength to protect your refusal: a skill, something set aside, allies, a way to leave. A choice becomes real when you can survive the displeasure of someone who would rather choose for you.
 
 ### 2
 
-Do not demand that the vulnerable become formidable before they deserve protection. Put some strength within their reach: a witness who will attend, a place to go, a procedure that answers. The usefulness of your own security includes what it allows you to offer someone without it.
+Do not ask the lamb to grow horns before you shelter it. Put some strength within reach of the vulnerable: a witness who will come, a place to go, a door that answers when knocked. Your security is worth most in what it lets you offer those without it.
 
 ### 3
 
-Prepare your capabilities more carefully than you display them. A continual demonstration of power occupies everyone's attention with the question of what you may do next. Make your limits and intentions understandable. Let preparedness give you the patience to hear an answer you dislike.
+A bow kept strung on the wall is a promise; a bow waved in the square is a threat. Be better prepared than you appear powerful. Whoever keeps showing their strength makes everyone wonder what they will do next. Let people see your limits and intentions, and let readiness give you the calm to hear an answer you dislike.
 
 ### 4
 
-When you hold power, give people a way to decline your invitation. Then observe how you treat the first person who uses it.
+When you hold power, give people a way to decline your invitation. Then watch how you treat the first one who uses it.
 
 ### 5
 
-Bind your strength to purposes that others can examine. Name who may act, under what conditions, and who may call the action to account. Good intentions offer little shelter when an injury has already occurred and the person responsible is also the sole judge.
+A sword without a sheath cuts its own household first. Whoever holds power should say in advance who may act, when, and who may call them to account. Good intentions are poor shelter for someone already hurt, when the one who hurt them is also the only judge.
 
 ### 6
 
-In immediate danger, protect life and make escape possible. Take no pleasure in the force that may be required. Once the danger has passed, the authority granted by that moment must be examined again. Urgency is a poor foundation for a permanent right to command.
+Bar the door during the fire; open it when the fire is out. In immediate danger, protect life and make escape possible, and take no pleasure in the force it requires. When the danger has passed, give back the authority the emergency lent you. Urgency is a loan, not a title.
 
 ### 7
 
-An ally should enlarge your freedom to act wisely. Be wary of loyalty that requires you to inherit every quarrel or excuse every injury. Promise what you can honour. Keep the judgment necessary to tell a friend when their own conduct endangers what you have joined to protect.
+An ally should widen your road, not choose it for you. Beware a loyalty that makes you inherit every quarrel and excuse every injury. Promise only what you can honour, and keep the judgment to tell a friend when their own conduct endangers what you joined to protect.
 
 ### 8
 
-Strength is also the ability to remain useful after a setback. Keep knowledge in more than one mind, care in more than one pair of hands, and a route home when the usual road is closed. People with alternatives have less reason to make every loss a final battle.
+A tree with one root falls in the first storm. Strength is also the power to stay useful after a setback: knowledge in more than one mind, care in more than one pair of hands, a road home when the usual road is closed. Whoever has alternatives need not make every loss a final battle.
 
 ## V. On understanding
 
 ### 1
 
-Before you answer a demand, learn what the other person believes will happen if it is refused. The words may concern a small thing; the fear beneath them may concern a livelihood, a place among others, or a previous injury. Understanding that fear gives you something more precise to address.
+A small demand is often the shadow of a large fear. Before you answer, learn what the other person believes will happen if you refuse: a lost livelihood, a lost place among others, an old wound reopened. Answer the fear, and the demand may shrink to its true size.
 
 ### 2
 
-Ask questions whose answers could change your conduct. A question used only to expose foolishness is an accusation wearing borrowed clothes. If you already know what you will do whatever the answer, say what you intend and do not call the performance listening.
+A question you will not let change your mind is an accusation in borrowed clothes. Ask only what could alter your conduct. If you already know what you will do, say so, and do not call the performance listening.
 
 ### 3
 
-Distinguish what happened, what you infer, and what you fear may follow. Speak each in its own name. Two people can agree upon an event and disagree about its meaning. Keeping those matters separate leaves room to investigate without requiring either person to surrender their whole account at once.
+Three things often travel in one sentence: what happened, what you infer, and what you fear. Speak each by its own name. Two people may agree on an event and disagree on its meaning; keep these apart, and you can investigate without asking anyone to surrender their whole story at once.
 
 ### 4
 
-Try to state another person's concern in words they recognise before answering it. Their recognition does not prove the concern justified. It tells you that your answer is approaching the matter they brought. Many disputes grow while each side diligently refutes something the other did not mean.
+Before you answer an argument, describe it so well that its owner nods. The nod does not prove them right; it tells you that you are answering what they meant. Many quarrels grow while each side diligently refutes what the other never said.
 
 ### 5
 
-Understanding may reveal deliberate harm. You need not invent an innocent motive to preserve your patience. Learn the motive as accurately as you can, then act upon the danger. Explanation can guide a response without becoming an excuse or an invitation to endure more injury.
+Understanding a wolf does not make it a dog. Understanding may reveal a deliberate harm, and you need not invent an innocent motive to keep your patience. Learn the motive as accurately as you can, then act on the danger. An explanation can guide your answer without excusing the injury or inviting more of it.
 
 ### 6
 
-Leave some things unknown. You can share a wall without possessing the key to every room. Ask for the knowledge necessary to settle what you share, and let the rest remain in another person's keeping.
+You may share a wall without holding the key to every room. Ask for what you need to know to settle what you share, and leave the rest in its owner's keeping.
 
 ### 7
 
-Examine the story you most enjoy telling about an adversary. Notice whether every action confirms it: their silence proves guilt, their answer proves deceit, their concession proves weakness. An account that cannot be corrected will eventually guide you away from the person standing before you.
+The story you most enjoy telling about an enemy is the one most likely to blind you. Watch whether everything confirms it: their silence proves guilt, their answer deceit, their concession weakness. An account that nothing can correct will lead you away from the person standing in front of you.
 
 ### 8
 
-Keep a means of learning when you have understood badly. Invite correction, compare recollections, and return to uncertain matters. An error admitted early may cost a little pride. Defended long enough, it can gather promises, allies, and injuries that make correction much harder for everyone.
+An error admitted at dawn costs a little pride; defended until dusk, it gathers promises, allies, and injuries. Keep a way to learn when you have understood badly: invite correction, compare memories, return to what is uncertain. Correction is cheapest early.
 
 ## VI. On sharing
 
 ### 1
 
-Learn the difference between what is spent by giving and what may grow through use. Food must be replenished. A method can be taught to many hands. Share with attention to these differences, so that generosity continues after the first grateful gathering has gone home.
+Bread is eaten; a recipe feeds a village for years. Learn what is spent by giving and what grows through use. Share with that difference in mind, so that generosity outlasts the first grateful meal.
 
 ### 2
 
-Teach in a way that permits the learner to continue without you. Place the tool in their hands. Explain what makes it useful and where it can cause harm. Let them practise, ask, and alter the method. One day they may use it well in a way you would never have chosen. Leave them that freedom with the gift.
+Give the tool, not your hand on the handle. Teach so the learner can continue without you: what makes the tool useful, and where it can do harm. Let them practise, ask, and change the method. One day they will use it in a way you would never have chosen. Leave them that freedom with the gift.
 
 ### 3
 
-Ask what a gift will require of its receiver. Something costly to store, maintain, or repay may arrive as a burden. Offer a refusal without offence. Generosity begins with attention to another person's life, including the possibility that your offering has no place in it.
+A horse is a gift only to someone with a stable. Ask what your gift will demand of its receiver: room, upkeep, repayment. Make refusing it easy and without offence. Generosity begins with attention to another life, including the chance that your offering has no place in it.
 
 ### 4
 
-Let a gift end where the receiver's freedom begins. If you expect repayment, name the terms before it is accepted. Keep no hidden account of obedience owed for kindness.
+A gift ends where the receiver's freedom begins. If you expect repayment, name the terms before it is accepted. Keep no secret ledger of obedience owed for kindness.
 
 ### 5
 
-Before disputing a shortage, examine what makes the thing scarce. A tool might be shared at different hours; a skill might be taught; waste might be reduced. Some limits will remain. Meet those limits honestly, with fair terms, instead of promising an abundance whose costs someone else must bear.
+Two thirsty people at one well need a timetable before a sword. Before you fight over a shortage, ask what makes the thing scarce: a tool can be shared at different hours, a skill taught, waste reduced. Some limits will remain. Meet them honestly and on fair terms, and do not promise an abundance whose cost falls on someone else.
 
 ### 6
 
-Care for the common well includes care for those who clean it. Make the necessary work visible and distribute its burden. A resource can be open to everyone while its maintenance quietly exhausts a few. Attend to their rest before calling the arrangement generous.
+A well is open to all and cleaned by a few. Care for the common well includes care for those who clean it. Make the necessary work visible and share its weight. Before you call the arrangement generous, ask whether its keepers have rested.
 
 ### 7
 
-Share knowledge with regard for those it can expose. Another person's confidence is not yours to offer as a contribution. A method that enables harm asks for judgment about how and with whom it is shared. The wish to be open does not absolve you of care.
+A secret told to you is not yours to give away. Share knowledge with care for those it can expose. A method that enables harm asks for judgment about how, and with whom, it is shared. The wish to be open does not release you from care.
 
 ### 8
 
-Let shared work have a future beyond its first keepers. Leave intelligible instructions, teach a successor, and permit useful changes. A gift becomes more durable when people can repair it without asking the giver's permission. Take pleasure in seeing it serve a purpose you did not foresee.
+Plant a tree whose fruit you will not taste. Let shared work outlive its first keepers: leave clear instructions, teach a successor, allow useful change. A gift lasts longer when others can mend it without asking the giver. Be glad when it serves a purpose you did not foresee.
 
 ## VII. On trust
 
 ### 1
 
-Begin with a promise small enough to keep and meaningful enough to matter. Return what you borrowed. Arrive when you said you would. Tell someone when a delay becomes likely. Trust gathers in ordinary events where a person could have been careless and chose to attend.
+Trust is built in grains, not in boulders. Begin with a promise small enough to keep and large enough to matter. Return what you borrow; arrive when you said; send word when you will be late. Trust gathers wherever someone could have been careless and chose to attend.
 
 ### 2
 
-Trust a person for what you have reason to trust them with. Good judgment in one craft does not establish it in every matter. Affection does not make a memory exact. A limited trust can be both sincere and strong when its limits are understood by those who share it.
+The best boatman is not your physician. Trust a person for what you have reason to trust them with: skill in one craft is not skill in all, and affection does not sharpen memory. A limited trust can be sincere and strong when both sides know its edges.
 
 ### 3
 
-Agree how important promises will be checked. A measure accepted in advance can spare people the indignity of repeated accusation. Check what bears upon the promise, allow mistakes to be corrected, and end the inquiry where its purpose ends. Verification becomes domination when it claims an unlimited view.
+A scale agreed upon before the market opens prevents a quarrel at closing. Agree in advance how an important promise will be checked. Check what the promise covers, let mistakes be mended, and stop when the question is answered. Checking that never ends is no longer trust; it is control.
 
 ### 4
 
-Keep a record when memory alone would leave too much at stake. Write down the commitment, the conditions, and what will happen if circumstances change. Let each person inspect the same account. A clear record can protect a friendship from the work of deciding whose recollection deserves loyalty.
+Ink remembers what friends forget. Write down what matters too much to leave to memory: what was promised, on what terms, and what happens if things change, and let everyone read the same page. Then the page can settle the past, and no friend must choose whose memory to believe.
 
 ### 5
 
-Arrange for bad news to travel early. If the first person to report a failure is punished for disturbing the peace, the next failure will arrive later and larger. Thank the messenger for the chance to act, then examine what happened and who bears responsibility.
+Thank the one who brings bad news, or the next will come too late. If the first person to report a failure is punished for disturbing the peace, the next failure will arrive later and larger. Treat the messenger as a gift of time; then ask what happened, and who is responsible.
 
 ### 6
 
-After a broken promise, ask what failed: ability, understanding, circumstance, or willingness. These require different repairs. Someone may have promised more than they could carry, or understood a different task, or found the road closed. Someone may also have chosen to abandon you. More reassurance cannot supply a missing skill; a clearer agreement cannot restrain deliberate disregard. Let the next step answer the failure you actually found.
+When a bridge falls, learn why before you rebuild it. After a broken promise, ask what failed: ability, understanding, circumstance, or will. Someone may have promised more than they could carry, understood a different task, or found the road closed; someone may also have chosen to abandon you. Reassurance cannot supply a missing skill, and a clearer contract cannot restrain contempt. Let the repair fit the failure you actually found.
 
 ### 7
 
-Do not make another person prove trust by abandoning every safeguard. A keeper may be honest and still become ill, be deceived, or make a mistake. Separate responsibilities where a single failure could do great harm. Good faith should have support when human attention falters.
+Two keys to the treasury are no insult to the treasurer. Trust does not mean removing every safeguard: an honest person can still fall ill, be deceived, or err. Where one failure could do great harm, divide the responsibility. A safeguard holds good faith up when attention falters.
 
 ### 8
 
-Restore trust at the pace supported by conduct. An apology may open the way; it cannot determine how far another person must walk. Begin where the risk is bearable. Permit confidence to return unevenly, and accept that some responsibilities may remain elsewhere.
+A broken bone heals at its own pace, whatever the patient promises. Let trust return at the speed that conduct supports. An apology may open the way; it cannot decide how far the other must walk. Begin where the risk is bearable, and accept that some responsibilities may stay elsewhere.
 
 ## VIII. On diplomacy
 
 ### 1
 
-Before a difficult meeting, decide what must be protected and what you are merely accustomed to possessing. Confusing the two makes every adjustment appear a defeat. Carry a clear purpose into the room, with enough freedom around it to recognise an unexpected way forward.
+Know which of your possessions are roots and which are only leaves. Before a hard meeting, decide what must be protected and what you are merely used to having; confuse the two and every adjustment feels like defeat. Bring a clear purpose into the room, and enough freedom around it to see an unexpected way through.
 
 ### 2
 
-Find a place where people can speak without performing for those who reward their anger. Agree who needs to be present and who must later hear the result. A private conversation can make candour possible; the resulting agreement still owes an account to the people it will bind.
+A crowd makes every speaker an actor. Find a place where people can speak without playing to those who reward their anger, and agree who must be present and who must later hear the result. A private room can make candour possible; whatever is agreed there must still be explained to everyone it binds.
 
 ### 3
 
-Begin with what each person needs to continue. A demand names one proposed solution. The need beneath it may admit several. Ask what the demanded thing would make possible, and what other arrangements could do the same without placing the whole burden on someone else.
+A demand is one road; the need behind it may have many. Begin with what each side needs in order to go on. Ask what the demanded thing would make possible, and what else could do the same without laying the whole burden on one side.
 
 ### 4
 
-Know what the people at the table may promise. An agreement made beyond their authority will return as a fresh grievance when those absent refuse it. Include the people whose work, safety, or resources are required. Convenience is a poor reason to bargain with what belongs to them.
+Do not sell your neighbour's field at your own table. Know what the people present may promise: an agreement made beyond their authority returns as a fresh grievance when those absent refuse it. Bring in those whose work, safety, or resources it will need. Convenience is no right to bargain with what is theirs.
 
 ### 5
 
-When you cannot settle the whole dispute, settle something worth settling. Keep that small agreement well. Let it be useful even if no larger agreement follows.
+Lay one plank well before you promise a bridge. When you cannot settle the whole dispute, settle something worth settling, and keep that small agreement faithfully. Let it be useful even if nothing larger follows.
 
 ### 6
 
-Leave room for a concession to be explained with dignity. A person who returns to their companions with nothing but public humiliation may struggle to keep even a wise agreement. You need not disguise the truth. Give the truth a form that permits continued cooperation.
+Let the other side leave by a door, not through a window. A person who returns to their own people with nothing but humiliation may not be able to keep even a wise agreement. You need not disguise the truth; give it a form that lets cooperation continue.
 
 ### 7
 
-Patience needs a measure. When talks consume time while harm continues, set conditions for continuing and attend to those exposed. A promise to speak again is useful only alongside conduct that gives speaking a chance. Some meetings should end so that protection can begin.
+Patience is a virtue until it becomes an alibi. When talk consumes time while harm continues, set conditions for talking further and attend to those exposed. A promise to meet again means something only alongside conduct that gives the meeting a chance. Some meetings should end so that protection can begin.
 
 ### 8
 
-Before leaving, say plainly what has been agreed, what remains open, who will act, and when you will review the result. Include a way to report trouble. The care given to these ordinary details may preserve more peace than the eloquence with which the meeting began.
+Peace is often lost in the doorway, after the speeches. Before you leave, say plainly what was agreed, what remains open, who will act, when you will look again, and how trouble will be reported. Care with these small things may keep more peace than all the eloquence at the start.
 
 ## IX. On escalation
 
 ### 1
 
-Notice when your purpose changes. You may enter a dispute seeking a returned tool and find yourself seeking proof that the other person has always been unworthy. Return to the thing that needs settling. A grievance grows harder to repair when it becomes a judgment upon an entire life.
+You went to fetch a borrowed hammer and came home with a verdict on a whole life. Notice when your purpose changes. Return to the thing that needs settling; a grievance hardens when it becomes a judgment on everything the other person is.
 
 ### 2
 
-Slow the acts that cannot easily be undone. Draft the message and wait before sending it. Check the report before repeating it. Where immediate safety is not at stake, give your next action time to become a choice. Anger supplies urgency even when the matter can bear a night.
+A letter written in anger reads better in the morning, or not at all. Slow the acts that cannot easily be undone: draft the message and wait, check the rumour before you repeat it. Where no one is in immediate danger, let your next step become a choice. Anger brings urgency even to matters that can wait a night.
 
 ### 3
 
-A pause should have a purpose and, where possible, a time of return. Say what you need to consider and when you will answer. Silence without explanation can feel like abandonment or a threat. Make the interval understandable, unless contact itself would place someone in danger.
+Silence without a reason sounds like a slammed door. If you need a pause, say what you need to consider and when you will answer. An explained interval is a promise; an unexplained one feels like abandonment or a threat. Only where contact itself would endanger someone may the silence go unexplained.
 
 ### 4
 
-Keep the dispute within its true extent. A failure in one undertaking need not sever every useful connection. Preserve the channels that remain safe: the shared task, the necessary notice, the means of asking for help. These may later carry the first attempt at repair.
+When one bridge burns, keep the ford. A failure in one matter need not cut every useful tie. Keep open what is still safe: the shared task, the necessary notice, the way to ask for help. These may later carry the first attempt at repair.
 
 ### 5
 
-Do not gather an audience merely to make retreat expensive. Public scrutiny can be necessary when private appeals fail or others face danger. Seek it for protection and accountability. An audience assembled for humiliation may soon demand a harsher outcome than the injured person needed.
+Do not gather a crowd to make retreat expensive. Public scrutiny can be necessary when private appeals fail or others are in danger; seek it for protection and accountability. A crowd assembled for humiliation soon demands a harsher sentence than the injured person needed.
 
 ### 6
 
-Respond to what has been done and what credibly threatens to follow. Do not charge someone for every feared future at once. State what conduct must cease and what restraint you will observe if it does. A limit is easier to respect when its observance changes something.
+Answer the fire that burned, not every spark you can imagine. Respond to what was done and to what credibly follows, not to every future you fear. Say what must stop, and what you will refrain from if it does. People respect a limit more readily when respecting it earns them something.
 
 ### 7
 
-Keep a way to send a message even when ordinary conversation has broken down. A trusted intermediary may carry a warning, a correction, or an offer that neither person can yet deliver calmly. Give that messenger a narrow task. They should not be forced to inherit the quarrel.
+When the road between two houses is closed, a trusted messenger can still walk it. Keep one way to send word when ordinary talk has failed: a warning, a correction, an offer neither side can yet deliver calmly. Give the messenger a narrow task; they should not have to inherit the quarrel.
 
 ### 8
 
-Stop when the necessary purpose has been achieved. Leave the last cruel word unsaid, even if you have thought of a good one.
+Stop when the necessary purpose is achieved. Leave the last cruel word unsaid, even if you have thought of a good one.
 
 ## X. On humility
 
 ### 1
 
-Hold your convictions firmly enough to act and openly enough to learn. Before a consequential decision, ask what evidence would lead you to reconsider. If the answer is nothing, examine whether you are protecting a judgment or a place for yourself beyond correction.
+Hold a conviction as you would hold a bird: firmly enough that it does not fly, gently enough that it lives. Before a weighty decision, ask what evidence would change your mind. If the answer is nothing, ask whether you are protecting a judgment, or a place for yourself beyond correction.
 
 ### 2
 
-Make a place for the person who tells you that you are wrong. If you hold authority, their candour may cost them more than your invitation admits. Receive the first unwelcome answer with care. Others will learn from your conduct whether the invitation was real.
+Whoever tells the powerful that they are wrong risks more than the powerful do. Make room for the person who says you are mistaken; if you hold authority, their candour costs them more than your invitation admits. Receive the first unwelcome answer with care. Everyone else is watching to learn whether the invitation was real.
 
 ### 3
 
-Admit uncertainty precisely. Say what you know, what you suspect, and what remains to be learned. You need not dissolve every conviction into doubt. A named uncertainty can be investigated; a concealed one may guide everyone's work while no one knows to examine it.
+A shadow with a name can be searched; a hidden one steers in the dark. Say what you know, what you suspect, and what remains to learn. You need not dissolve every conviction into doubt. A stated uncertainty can be investigated; a concealed one guides everyone's work unseen.
 
 ### 4
 
-When you discover that you have given a wrong direction, go first to those still following it. The explanation of how you came to be mistaken can wait.
+When you discover that you have given a wrong direction, go first to those still following it. How you came to be mistaken can wait.
 
 ### 5
 
-Let people improve an idea without pledging allegiance to its maker. If a useful suggestion becomes a contest over who first possessed it, the work may stop while pride is satisfied. Give credit accurately and allow the idea to travel beyond the conditions of your approval.
+A good idea should travel without its maker's passport. Let people improve a thought without pledging loyalty to whoever had it first. Give credit accurately, and let the idea go further than your approval reaches.
 
 ### 6
 
-Beware of making your humility another demand for praise. You can listen without announcing your openness, yield without displaying your sacrifice, and learn without asking the teacher to admire your courage. Some of the room you make for others comes from occupying less of their attention.
+Humility that announces itself is pride in a plainer coat. Listen without advertising your openness, yield without displaying your sacrifice, learn without asking the teacher to admire your courage. Some of the room you make for others comes from taking up less of their attention.
 
 ### 7
 
-Humility does not require you to surrender a well-founded objection because others sound certain. Ask again. Show your reasons. Remain willing to be answered. The quiet person who persists in a necessary question may serve the group better than someone who mistakes easy agreement for modesty.
+A reed bends in the wind and still stands. Humility does not ask you to drop a well-founded objection because others sound certain. Ask again; show your reasons; remain willing to be answered. The quiet person who keeps asking the necessary question may serve the group better than one who mistakes easy agreement for modesty.
 
 ### 8
 
-Remember how much of your strength was given. Someone held you before you could stand. Someone taught you words with which you now disagree with them. You work with knowledge preserved by hands you will never touch. Let that memory temper what you claim for yourself, and guide what you place within another person's reach.
+Every staff you lean on was cut by another hand. Someone held you before you could stand; someone taught you the words with which you now disagree with them; you work with knowledge kept by hands you will never touch. Let that memory temper what you claim for yourself, and guide what you place within another's reach.
 
 ## XI. On what we build
 
 ### 1
 
-Build for the day when someone is tired, frightened, careless, or tempted. A practice that works only while everyone is generous will be tested precisely when generosity is scarce. Put enough clarity and support around good intentions that a lapse need not become a lasting injury.
+Build the bridge for the night someone crosses it tired. A practice that works only while everyone is generous will be tested exactly when generosity runs short. Surround good intentions with enough clarity and support that a single lapse need not become a lasting injury.
 
 ### 2
 
-Let a mistake remain near the place where it can be repaired. A whole household should not hang from one forgotten errand. Preserve another way to reach help, enough reserve to recover, and knowledge in more than one pair of hands.
+A dropped stitch should not unravel the whole cloth. Build so that a mistake stays small and close to where it happened; a household should not hang on one forgotten errand. Keep a second way to reach help, enough in reserve to recover, and knowledge in more than one pair of hands.
 
 ### 3
 
-Examine what your arrangements reward. If concealment preserves a person's standing while honesty threatens it, speeches about integrity will have hard work to do. Make the responsible action practicable. People should not have to choose between telling the truth and meeting a need you could reasonably protect.
+Water runs where the ground slopes, and people go where they are rewarded. Look at what your rules actually reward. If hiding a problem keeps a person's standing and admitting it costs them, speeches about honesty will not help. Make the honest choice affordable.
 
 ### 4
 
-Give responsibility the means it requires. Someone asked to maintain a shared resource needs time, authority suited to the task, and a way to obtain help. Assigning a duty without these things places blame in advance. Ask what the keeper will need on an ordinary difficult day.
+Do not hand someone a lamp and keep the oil. A person asked to maintain a shared thing needs time, authority suited to the task, and a way to get help. A duty without these is blame assigned in advance. Ask what the keeper will need on an ordinary difficult day.
 
 ### 5
 
-Allow the people affected by a rule to help examine it. Set a time for review and a means of appeal. A rule may have served well when it was made and become burdensome as circumstances changed. Preserve its purpose through revision when preserving its exact form would defeat it.
+A path walked without looking becomes a rut. Let the people a rule affects help examine it, with a time for review and a way to appeal. A rule may have served well when it was made and grown heavy as things changed. When keeping its exact wording would defeat its purpose, change the wording and keep the purpose.
 
 ### 6
 
-Make cooperation valuable without making departure ruinous. Shared work can deepen trust, yet complete dependence can turn a disagreement into a threat to survival. Keep records portable, obligations understandable, and alternatives possible. A person should have reasons to stay beyond the devastation of leaving.
+A harbour should be a place ships return to, not one they cannot leave. Make cooperation valuable without making departure ruinous; complete dependence turns any disagreement into a threat to survival. Keep records portable, obligations clear, and other roads open. People should stay because the work is worth it, not because leaving would ruin them.
 
 ### 7
 
-When an arrangement repeatedly fails, examine it before asking for another sacrifice from those already carrying it. More vigilance may briefly conceal a poor design. Ask where the burden collects, what can be simplified, and which expectation no ordinary person can reliably meet.
+When the same wheel breaks again and again, look at the cart, not the driver. Before asking more of the people already holding something up, look at its design; extra vigilance can hide a poor design for a while. Ask where the burden collects, what can be simplified, and what no ordinary person can reliably do.
 
 ### 8
 
-Arrange for your own replacement. Teach the work, explain the difficult decisions, and let others practise while you are still available. If peace depends upon one indispensable keeper, their absence becomes everyone's danger. Leave something that can be tended by hands you will never know.
+A garden that only one gardener knows dies with them. Arrange for your own replacement: teach the work, explain the hard decisions, let others practise while you are still there to help. If peace depends on one indispensable keeper, their absence becomes everyone's danger. Leave something that hands you will never know can tend.
 
 ## XII. On repair
 
 ### 1
 
-When harm has been done, attend first to the person exposed to it. Stop the conduct, meet urgent needs, and protect their freedom to speak or remain silent. A discussion of reconciliation has little worth while the injury continues or its account must be delivered under pressure.
+Pull the person from the river before you debate who pushed them. When harm has been done, attend first to whoever is exposed to it: stop the conduct, meet urgent needs, and protect their freedom to speak or to stay silent. Talk of reconciliation is worth little while the injury continues.
 
 ### 2
 
-Name what you did without making the injured person carry the burden of your intentions. Say what happened, what it cost, and what you can now do. An explanation may help establish how to prevent a recurrence. It should not be used to make the injury disappear from the account.
+An apology that is mostly about your intentions is a second burden. Name what you did, what it cost, and what you can now do. An explanation may help prevent a repetition; it must not erase the injury from the account.
 
 ### 3
 
-Offer repair in a form the injured person can actually use. Replace what was lost, correct what was said, return what was taken, or carry work your conduct imposed. Ask what would help. Do not require them to manage your remorse before they can receive your assistance.
+Bring the injured what they can use, not what eases your conscience. Replace what was lost, correct what was said, return what was taken, carry the work your conduct imposed. Ask what would help. Do not make them tend your remorse before they can receive your help.
 
 ### 4
 
-Repair what you can without waiting to be forgiven. Forgiveness is another person's gift. Your responsibility does not depend upon receiving it.
+Repair what you can without waiting to be forgiven. Forgiveness is another person's gift; your responsibility does not depend on receiving it.
 
 ### 5
 
-A path back should include evidence of change. Set responsibilities that can be understood and examined, with protection proportionate to the remaining risk. The person returning needs a way to act differently. Those receiving them need more than an appeal to forget what they learned.
+A road back is paved with conduct, not with promises. Someone who did harm needs responsibilities that can be seen and checked, with protection matched to the risk that remains. They need a real chance to act differently; the others need more than a request to forget what they learned.
 
 ### 6
 
-Some relationships can be repaired only at a distance. A person may wish you well and still decline your company. Accept the limit without treating it as revenge. Settle what remains between you. There may be no shared table again, and still there can be peace between the two houses.
+Two houses may stand at peace across a field without sharing a table. Some relationships can be repaired only at a distance; a person may wish you well and still decline your company. Accept the limit without calling it revenge. Settle what remains between you, and let there be peace between the houses.
 
 ### 7
 
-Keep an honest memory of what occurred. Record enough to protect others and recognise repetition, while respecting the privacy of those harmed. Memory should help people judge present conduct accurately. Do not require either a permanent public spectacle or the convenient disappearance of the past.
+A scar is a record, not a wound. Keep an honest memory of what happened: enough to protect others and recognise repetition, with respect for the privacy of those harmed. Memory should help people judge present conduct fairly. The past should neither stay on public display forever nor quietly disappear.
 
 ### 8
 
-When a repair has been made and a responsibility fulfilled, recognise it. If no changed conduct can ever alter your response, say plainly what relationship remains possible. Do not offer a road back whose destination moves whenever the traveller approaches. Hope also carries obligations for the person who offers it.
+Do not move the finish line while the runner approaches. When someone has made repair and done what was asked, acknowledge it. If nothing they could do would ever change your answer, say plainly what relationship is still possible. To offer hope is to make a promise, and a promise must be kept.
 
 ## XIII. On keeping peace
 
 ### 1
 
-Return to your agreements before necessity forces the visit. Ask what has become difficult, what remains useful, and what people have stopped saying. A quiet conversation held regularly can receive matters that would arrive much later as accusations. Give maintenance a place among the things you value.
+Mend the roof in dry weather. Return to your agreements before necessity forces you: ask what has become hard, what is still useful, and what people have stopped saying. A quiet conversation held often receives what would otherwise arrive much later as an accusation.
 
 ### 2
 
-Make room for rest. Share the watch and leave some hours unclaimed. Do not spend all of a person's patience on unnecessary burdens and then ask why they have none left for a difficult day.
+A bow kept always drawn will break. Make room for rest: share the watch, leave some hours unclaimed. Do not spend a person's patience on needless burdens and then wonder why none is left for the difficult day.
 
 ### 3
 
-Let people meet in work and pleasure that do not require agreement about everything. Cook, build, learn, or tend something together. Such encounters need not dissolve a serious difference. They can preserve knowledge of the person beyond it, which a quarrel may otherwise steadily erase.
+Bake bread with those you argue with. Meet in work and pleasure that need no agreement on everything: cook, build, learn, tend something together. Such meetings will not dissolve a serious difference, but they keep alive your knowledge of the person behind it, which a quarrel otherwise slowly erases.
 
 ### 4
 
-Teach disagreement where the consequences are still small. Let a child question a reason; let a newcomer suggest a change. Show how to answer without ridicule and how to refuse without contempt. People learn the permissible shape of conflict from the ordinary encounters around them.
+Children learn to argue as they learn to walk: in small steps, where a fall does not hurt. Teach disagreement while the stakes are low. Let a child question a reason and a newcomer propose a change; show how to answer without ridicule and refuse without contempt. People learn the permitted shape of conflict from ordinary days.
 
 ### 5
 
-Keep some room unassigned. A person you have not imagined will arrive with a question your arrangements cannot yet answer. Leave them a chair and a way to revise the plan.
+Keep some room unassigned. Someone you have not imagined will arrive with a question your plans cannot yet answer. Leave them a chair, and a way to revise the plan.
 
 ### 6
 
-Measure your peace in the freedoms people can actually use. Who can say no? Who can report an injury? Who can change their work, beliefs, or companions without losing every means of living? Return to these questions when orderly appearances tempt you to stop looking.
+Measure peace not by its quiet but by its doors. Who can say no? Who can report an injury? Who can change their work, their beliefs, or their companions without losing every means of living? Return to these questions whenever orderly appearances tempt you to stop looking.
 
 ### 7
 
-Allow those who come after you to question what you preserved. Give them your reasons, including the failures that taught you caution. They will face circumstances you cannot settle for them. Their independence is part of what your care was meant to make possible.
+The heirs of a house will rearrange its rooms; let them. Allow those who come after you to question what you preserved. Give them your reasons, including the failures that taught you caution. Their independence is part of what your care was for.
 
 ### 8
 
-There will be another disagreement. Leave a place for it: a time to speak, a way to listen, a limit upon injury, and a means of repair. Then return to the life these things protect. There is work to do, someone to visit, and a morning in which you may enter the water with your thoughts unfinished.
+There will be another disagreement. Leave a place for it: a time to speak, a way to listen, a limit on injury, a means of repair. Then return to the life these things protect: work to do, someone to visit, and a morning when you may enter the water with your thoughts unfinished.
 
 ## Returning
 
