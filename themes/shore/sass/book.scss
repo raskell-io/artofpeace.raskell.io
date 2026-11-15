@@ -34,6 +34,7 @@
 :root[data-size='largest'] { --body-size: 1.7rem; }
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-padding-top: 112px; }
+@media (max-width: 760px) { html { scroll-padding-top: 76px; } }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--serif); -webkit-font-smoothing: antialiased; }
 a { color: inherit; text-underline-offset: .25em; text-decoration-thickness: 1px; }
 a:hover { color: var(--accent); }
@@ -58,12 +59,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible, select:focus-visib
 .quiet-link:hover { text-decoration: underline; }
 .resume-link { display: block; width: fit-content; margin-top: 1.5rem; color: var(--accent); font: .75rem/1.5 var(--sans); }
 .contents-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: 3.5rem; }
-.contents-list li a { display: grid; grid-template-columns: 3rem 1fr 1rem; gap: .6rem; align-items: baseline; text-decoration: none; border-bottom: 1px solid var(--rule); padding: 1.1rem 0; font-size: 1.2rem; }
+.contents-list li a { display: grid; grid-template-columns: 3rem 1fr; gap: .6rem; align-items: baseline; text-decoration: none; border-bottom: 1px solid var(--rule); padding: 1.1rem 0; font-size: 1.2rem; }
 .contents-list .chapter-number { color: var(--muted); font: .65rem var(--sans); }
-.contents-arrow { color: var(--muted); font: .8rem var(--sans); }
 .contents-list .bookend { grid-column: 1 / -1; }
-.contents-list .bookend a { font-style: italic; font-size: 1.1rem; grid-template-columns: 3rem 1fr 1rem; }
-.contents-list li a:hover .contents-arrow { color: var(--accent); }
+.contents-list .bookend a { font-style: italic; font-size: 1.1rem; grid-template-columns: 3rem 1fr; }
+.contents-list li a:hover { color: var(--accent); }
 .reading-progress { position: fixed; top: 0; left: 0; right: 0; height: 2px; z-index: 20; pointer-events: none; }
 .reading-progress span { display: block; height: 100%; width: 0; background: var(--accent); }
 .passage:target { background: var(--wash); outline: .8rem solid var(--wash); }

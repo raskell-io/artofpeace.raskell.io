@@ -94,3 +94,20 @@
   }));
   document.querySelectorAll('[data-print]').forEach(button => button.addEventListener('click', () => print()));
 })();
+
+/* Tuck the header away while reading down; bring it back on the way up, near the top, or while a menu is open. */
+(() => {
+  const header = document.querySelector('.site-header');
+  if (!header) return;
+  let last = window.scrollY, ticking = false;
+  const busy = () => header.querySelector('details[open]') || header.contains(document.activeElement) || document.querySelector('dialog[open]');
+  const update = () => {
+    const y = window.scrollY, delta = y - last;
+    if (y < 120 || busy()) header.classList.remove('is-tucked');
+    else if (delta > 6) header.classList.add('is-tucked');
+    else if (delta < -6) header.classList.remove('is-tucked');
+    last = y; ticking = false;
+  };
+  window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  header.addEventListener('focusin', () => header.classList.remove('is-tucked'));
+})();

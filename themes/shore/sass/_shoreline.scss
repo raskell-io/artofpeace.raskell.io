@@ -25,9 +25,10 @@
 .bay-contents { margin: 0 8% 65px; padding-top: 25px; border-top: 1px solid var(--rule); scroll-margin-top: 1rem; }
 .bay-contents nav { margin-top: 20px; }
 .bay-chapters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 32px; list-style: none; padding: 0; margin: 0; }
-.bay-chapters a { display: grid; grid-template-columns: 35px 1fr 20px; gap: 12px; padding: 14px 0; border-bottom: 1px solid var(--rule); text-decoration: none; font: .75rem/1.6 var(--sans); }
+.bay-chapters a { display: grid; grid-template-columns: 35px 1fr; gap: 12px; padding: 14px 0; border-bottom: 1px solid var(--rule); text-decoration: none; font: .75rem/1.6 var(--sans); }
 .bay-chapters .chapter-number { font-size: .63rem; color: var(--muted); }
-.bay-chapters a > span:last-child { text-align: right; }
+.bay-chapters a { transition: color .3s ease; }
+.bay-chapters a:hover, .bay-chapters a:focus-visible { color: var(--accent); }
 .bookend-link { display: flex; gap: 1rem; align-items: baseline; padding: 1rem 0; font: italic .9rem/1.6 var(--serif); text-decoration: none; }
 .bookend-link > span:first-child { width: 35px; color: var(--muted); font: .63rem/1.6 var(--sans); }
 .bookend-link > span:last-child { font: .7rem/1.6 var(--sans); }
@@ -44,6 +45,16 @@
 .footer-colophon p { margin: 0; }
 .footer-colophon p:last-child { text-align: right; }
 .footer-colophon a { text-decoration: underline; }
+/* A small footer: who wrote the book, and the few links a reader needs. */
+.footer-compact { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: clamp(2rem, 6vw, 5rem); align-items: start; padding: 45px 0 40px; }
+.footer-invitation + .footer-compact { border-top: 1px solid #657b71; }
+.footer-compact .footer-about { margin: 0; max-width: 32rem; }
+.footer-links { display: flex; flex-direction: column; align-items: flex-start; gap: .8rem; font: .85rem/1.6 var(--sans); justify-self: end; }
+.footer-links a:hover { text-decoration: underline; }
+/* The header steps aside while reading down the page, and returns on the way back up. */
+.site-header { transition: transform .32s ease; }
+.site-header.is-tucked { transform: translateY(-100%); }
+@media (prefers-reduced-motion: reduce) { .site-header { transition: none; } }
 .footer-colophon nav { display: flex; gap: 25px; }
 @media (max-width: 700px) {
   .site-header { min-height: 66px; padding: 0 5%; gap: .8rem; }
@@ -85,9 +96,8 @@
     .bay-hero h1 { animation: shore-arrive 1.4s cubic-bezier(.22,.61,.36,1) .1s both; }
     .bay-hero > .subtitle { animation: shore-arrive 1.2s ease-out .25s both; }
     .bay-foot { animation: shore-arrive 1.2s ease-out .4s both; }
-    .home-page .primary-link span, .bay-chapters a > span:last-child { transition: transform .6s ease; }
+    .home-page .primary-link span { transition: transform .6s ease; }
     .home-page .primary-link:hover span, .home-page .primary-link:focus-visible span { transform: translate(3px, -3px); }
-    .bay-chapters a:hover > span:last-child, .bay-chapters a:focus-visible > span:last-child { transform: translate(3px, -2px); }
   }
   :root:not([data-motion='off']) .home-page .bay-resting::before,
   :root:not([data-motion='off']) .home-page .bay-resting::after,
@@ -133,7 +143,7 @@
 .footer-group h2 { font: .65rem/1.6 var(--sans); text-transform: uppercase; letter-spacing: .12em; color: #aec2b3; margin: 0 0 .55rem; }
 .footer-group a { display: inline-flex; align-items: baseline; gap: .5rem; }
 .footer-group a:hover { text-decoration: underline; }
-.footer-external { color: #9cb7a8; font-size: .7rem; }
+.footer-external { color: #9cb7a8; font-size: .7rem; margin-left: .25rem; }
 .footer-colophon { border-top: 1px solid #657b71; padding-top: 25px; align-items: center; font-size: .68rem; }
 .footer-colophon > a { text-decoration: none; }
 @media (max-width: 1000px) {
@@ -143,15 +153,16 @@
   .footer-about { max-width: 520px; }
 }
 @media (max-width: 760px) {
-  .site-header { grid-template-columns: 1fr auto; padding: 16px 5% 10px; gap: 10px 15px; }
-  .book-name { font-size: 1.2rem; }
-  .header-nav { grid-column: 1 / -1; grid-row: 2; justify-content: flex-end; gap: 1.5rem; font-size: .72rem; }
-  .header-nav > a { padding: .35rem 0; }
+  /* One row on phones: the book's name, the language, and the reading settings. Contents, About, and the
+     continuous edition stay one tap away in the footer and at the top of every chapter. */
+  .site-header { grid-template-columns: 1fr auto; min-height: 60px; padding: 0 5%; gap: 12px; }
+  .book-name { font-size: 1.15rem; }
+  .header-nav { grid-column: 2; grid-row: 1; gap: .9rem; font-size: .72rem; }
+  .header-nav > a { display: none; }
   .header-nav .settings summary { padding: .35rem .2rem; }
-  .footer-directory { padding: 35px 0 40px; }
+  .footer-compact { grid-template-columns: 1fr; gap: 28px; padding: 35px 0 32px; }
+  .footer-links { flex-direction: row; flex-wrap: wrap; gap: .7rem 1.4rem; }
   .site-footer, .home-page .site-footer { padding: 35px 7% 25px; }
-  .footer-columns { grid-template-columns: 1fr 1fr; gap: 2.5rem 1.5rem; }
-  .footer-column:last-child { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
   .footer-colophon { align-items: flex-start; gap: 12px; }
 }
 @media (max-width: 360px) {

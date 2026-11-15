@@ -60,6 +60,9 @@ html:not(:lang(en)) .chapter-heading h1, html:not(:lang(en)) .chapter-heading h2
 @media (max-width: 900px) {
   .settings-panel { position: fixed; top: 112px; right: 5%; width: 370px; max-width: 90vw; max-height: calc(100dvh - 128px); }
 }
+@media (max-width: 760px) {
+  .settings-panel { top: 70px; max-height: calc(100dvh - 86px); }
+}
 @media (max-width: 400px) {
   .header-nav { gap: .75rem; }
   .settings-panel { padding: 18px; }

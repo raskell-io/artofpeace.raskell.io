@@ -5,6 +5,6 @@
   {% for chapter in book_data.sections %}
     {{ book::chapter(chapter=chapter, lang=lang, continuous=true) }}
   {% endfor %}
-  <div class="book-finish"><p class="eyebrow">{{ t | get(key="The end, for now") }}</p><p>{{ t | get(key="Keep what helps. Question what does not.") }}</p><a class="quiet-link" href="{{ get_url(path=locale_prefix ~ 'about/', trailing_slash=true) }}">{{ t | get(key="About this manuscript") }} <span aria-hidden="true">↗</span></a><button type="button" class="text-button js-only" data-print>{{ t | get(key="Print this book") }}</button></div>
+  <div class="book-finish"><p class="eyebrow">{{ t | get(key="The end, for now") }}</p><p>{{ t | get(key="Keep what helps. Question what does not.") }}</p><a class="quiet-link" href="{{ get_url(path=locale_prefix ~ 'about/', trailing_slash=true) }}">{{ t | get(key="About this manuscript") }} <span aria-hidden="true">→</span></a><button type="button" class="text-button js-only" data-print>{{ t | get(key="Print this book") }}</button></div>
 </div>
 {% endblock content %}

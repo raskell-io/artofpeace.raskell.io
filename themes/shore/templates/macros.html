@@ -1,7 +1,7 @@
 {% macro contents(sections, lang="en", compact=false) %}{% set t = load_data(path="translations/ui." ~ lang ~ ".json") %}{% set locale_prefix = '' %}{% if lang != 'en' %}{% set locale_prefix = lang ~ '/' %}{% endif %}
 <ol class="contents-list{% if compact %} compact{% endif %}">
 {% for chapter in sections %}
-<li{% if not chapter.roman %} class="bookend"{% endif %}><a href="{{ get_url(path=locale_prefix ~ chapter.slug ~ '/', trailing_slash=true) }}"><span class="chapter-number">{% if chapter.roman %}{{ chapter.roman }}{% elif loop.first %}{{ t | get(key="Opening") }}{% else %}{{ t | get(key="Closing") }}{% endif %}</span><span>{{ chapter.title }}</span><span class="contents-arrow" aria-hidden="true">↗</span></a></li>
+<li{% if not chapter.roman %} class="bookend"{% endif %}><a href="{{ get_url(path=locale_prefix ~ chapter.slug ~ '/', trailing_slash=true) }}"><span class="chapter-number">{% if chapter.roman %}{{ chapter.roman }}{% elif loop.first %}{{ t | get(key="Opening") }}{% else %}{{ t | get(key="Closing") }}{% endif %}</span><span>{{ chapter.title }}</span></a></li>
 {% endfor %}
 </ol>
 {% endmacro contents %}
@@ -11,7 +11,7 @@
   <header class="chapter-heading">
     <p class="eyebrow">{% if chapter.roman %}{% if lang == 'zh' %}第 {{ chapter.roman }} 章{% elif lang == 'ko' %}제{{ chapter.roman }}장{% else %}{{ t | get(key="Chapter") }} {{ chapter.roman }}{% endif %}{% elif chapter.slug == 'before-the-shore' %}{{ t | get(key="An opening") }}{% else %}{{ t | get(key="A closing") }}{% endif %}</p>
     {% if continuous %}<h2>{{ chapter.title }}</h2>{% else %}<h1>{{ chapter.title }}</h1>{% endif %}
-    {% if not continuous or chapter.slug == 'before-the-shore' %}<p class="book-byline chapter-byline">{{ t | get(key="By") }} <a href="{{ config.extra.author_url }}" rel="author">{{ config.extra.author }}</a></p>{% endif %}
+    {% if chapter.slug == 'before-the-shore' %}<p class="book-byline chapter-byline">{{ t | get(key="By") }} <a href="{{ config.extra.author_url }}" rel="author">{{ config.extra.author }}</a></p>{% endif %}
     <span class="chapter-rule" aria-hidden="true"></span>
     {% include "partials/chapter-art.html" %}
   </header>
