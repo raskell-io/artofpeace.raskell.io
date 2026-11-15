@@ -95,19 +95,38 @@
   document.querySelectorAll('[data-print]').forEach(button => button.addEventListener('click', () => print()));
 })();
 
-/* Tuck the header away while reading down; bring it back on the way up, near the top, or while a menu is open. */
+/* The header: transparent at the top; while reading down only the book's name stays; on the way back up the
+   navigation returns on a frosted bar. Menus close with Escape or a tap outside. */
 (() => {
   const header = document.querySelector('.site-header');
   if (!header) return;
-  let last = window.scrollY, ticking = false;
-  const busy = () => header.querySelector('details[open]') || header.contains(document.activeElement) || document.querySelector('dialog[open]');
+  const root = document.documentElement;
+  let last = window.scrollY, collapsed = false, ticking = false;
+  const settings = document.querySelector('.settings');
+  const nav = header.querySelector('.header-nav');
+  const phone = window.matchMedia('(max-width: 760px)');
+  const placeSettings = () => {
+    if (!settings || !nav) return;
+    if (phone.matches && settings.parentElement !== document.body) { document.body.appendChild(settings); settings.classList.add('is-floating'); }
+    else if (!phone.matches && !nav.contains(settings)) { nav.appendChild(settings); settings.classList.remove('is-floating'); }
+  };
+  placeSettings();
+  phone.addEventListener('change', placeSettings);
+  const busy = () => header.querySelector('details[open]') || (settings && settings.open) || (header.contains(document.activeElement) && document.activeElement !== document.body) || document.querySelector('dialog[open]');
   const update = () => {
     const y = window.scrollY, delta = y - last;
-    if (y < 120 || busy()) header.classList.remove('is-tucked');
-    else if (delta > 6) header.classList.add('is-tucked');
-    else if (delta < -6) header.classList.remove('is-tucked');
+    if (busy() || y < 120) collapsed = false;
+    else if (delta > 6) collapsed = true;
+    else if (delta < -6) collapsed = false;
+    root.classList.toggle('nav-collapsed', collapsed);
+    root.classList.toggle('nav-glass', !collapsed && y > 24);
     last = y; ticking = false;
   };
   window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
-  header.addEventListener('focusin', () => header.classList.remove('is-tucked'));
+  header.addEventListener('focusin', () => { collapsed = false; update(); });
+  const close = () => { header.querySelectorAll('details[open]').forEach(d => d.removeAttribute('open')); if (settings && settings.classList.contains('is-floating')) settings.open = false; };
+  document.addEventListener('keydown', event => { if (event.key === 'Escape') close(); });
+  document.addEventListener('click', event => { if (!header.contains(event.target)) header.querySelectorAll('.header-menu[open]').forEach(d => d.removeAttribute('open')); });
+  header.querySelectorAll('.header-sheet a').forEach(a => a.addEventListener('click', () => a.closest('details').removeAttribute('open')));
+  update();
 })();

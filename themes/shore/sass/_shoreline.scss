@@ -1,6 +1,39 @@
 /* Shoreline: the invitation and site frame. Reader typography stays in book.scss. */
-.site-header { position: sticky; top: 0; z-index: 10; min-height: 76px; padding: 0 5%; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; background: var(--paper); border-bottom: 1px solid var(--rule); }
-.home-page .site-header { background: var(--sky); border-bottom-color: transparent; }
+:root { --header-h: 76px; }
+/* The header floats, transparent, like raskell.io's: the book's name stays; the rest steps aside while reading
+   down and returns on a frosted bar on the way back up. */
+.site-header { position: fixed; top: 0; left: 0; right: 0; z-index: 30; min-height: var(--header-h); padding: 0 5%; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; background: transparent; box-shadow: 0 1px 0 transparent; transition: background .3s ease, box-shadow .3s ease; }
+.nav-glass .site-header { background: color-mix(in srgb, var(--paper) 74%, transparent); -webkit-backdrop-filter: blur(18px) saturate(150%); backdrop-filter: blur(18px) saturate(150%); box-shadow: 0 1px 0 color-mix(in srgb, var(--ink) 9%, transparent); }
+/* An open menu or panel drops the glass, which would otherwise trap its fixed sheet inside the bar. */
+.site-header:has(details[open]) { background: var(--paper); -webkit-backdrop-filter: none; backdrop-filter: none; }
+.header-nav, .header-menu { transition: opacity .26s ease, transform .32s cubic-bezier(.4, 0, .2, 1); }
+.nav-collapsed .header-nav, .nav-collapsed .header-menu { opacity: 0; transform: translateY(-160%); pointer-events: none; }
+/* While reading, the name keeps a small frosted pill so it stays legible over the text beneath it. */
+.book-name { transition: background .3s ease, box-shadow .3s ease, padding .3s ease, margin .3s ease; border-radius: 999px; }
+.nav-collapsed .book-name { padding: 6px 14px; margin-left: -14px; background: color-mix(in srgb, var(--paper) 82%, transparent); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); box-shadow: 0 0 0 1px color-mix(in srgb, var(--ink) 8%, transparent); }
+main { padding-top: var(--header-h); }
+.home-page main { padding-top: 0; }
+.home-page .bay-hero { padding-top: calc(var(--header-h) + 65px); }
+/* The phone menu: Contents, About, Read, and the languages, in one sheet. */
+.header-menu { display: none; }
+.header-menu summary { display: grid; place-items: center; width: 40px; height: 40px; cursor: pointer; list-style: none; border-radius: 10px; }
+.header-menu summary::-webkit-details-marker { display: none; }
+.header-menu summary span, .header-menu summary span::before, .header-menu summary span::after { display: block; width: 18px; height: 1.5px; border-radius: 2px; background: var(--ink); transition: transform .2s ease, background .2s ease; position: relative; }
+.header-menu summary span::before, .header-menu summary span::after { content: ""; position: absolute; left: 0; }
+.header-menu summary span::before { top: -6px; }
+.header-menu summary span::after { top: 6px; }
+.header-menu[open] summary span { background: transparent; }
+.header-menu[open] summary span::before { top: 0; transform: rotate(45deg); }
+.header-menu[open] summary span::after { top: 0; transform: rotate(-45deg); }
+.header-sheet { position: fixed; top: var(--header-h); left: 0; right: 0; padding: 18px 7% 28px; background: var(--paper); border-bottom: 1px solid var(--rule); box-shadow: 0 18px 30px -24px rgba(0, 0, 0, .35); animation: sheet-in .22s ease; }
+.sheet-links { display: flex; flex-direction: column; }
+.sheet-links a { padding: 14px 0; border-bottom: 1px solid var(--rule); font: 1.35rem/1.3 var(--serif); }
+.sheet-label { margin: 22px 0 10px; font: .65rem/1.6 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.sheet-languages { display: flex; flex-wrap: wrap; gap: 8px; }
+.sheet-languages a { padding: 9px 14px; border: 1px solid var(--rule); border-radius: 999px; font: .85rem/1.4 var(--sans); }
+.sheet-languages a[aria-current] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+@keyframes sheet-in { from { opacity: 0; transform: translateY(-8px); } }
+@media (prefers-reduced-motion: reduce) { .site-header, .header-nav, .header-menu { transition: none; } .header-sheet { animation: none; } }
 .site-header a { text-decoration: none; }
 .book-name { display: inline-flex; align-items: center; gap: 18px; font-size: 1.25rem; font-style: italic; white-space: nowrap; }
 .bay-mark { display: inline-block; position: relative; width: 32px; height: 16px; margin-left: 6px; border: 1px solid var(--accent); border-bottom: 0; border-radius: 32px 32px 0 0; flex-shrink: 0; }
@@ -52,9 +85,6 @@
 .footer-links { display: flex; flex-direction: column; align-items: flex-start; gap: .8rem; font: .85rem/1.6 var(--sans); justify-self: end; }
 .footer-links a:hover { text-decoration: underline; }
 /* The header steps aside while reading down the page, and returns on the way back up. */
-.site-header { transition: transform .32s ease; }
-.site-header.is-tucked { transform: translateY(-100%); }
-@media (prefers-reduced-motion: reduce) { .site-header { transition: none; } }
 .footer-colophon nav { display: flex; gap: 25px; }
 @media (max-width: 700px) {
   .site-header { min-height: 66px; padding: 0 5%; gap: .8rem; }
@@ -112,12 +142,12 @@
 .bay-water { position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: .94; mask-image: linear-gradient(90deg, transparent 5%, #00000010 27%, #000000c9 59%, #000 84%); }
 .bay-water-canvas, .bay-water-still { display: block; position: absolute; inset: 0; width: 100%; height: 100%; }
 .bay-water.water-ready .bay-water-still { visibility: hidden; }
-.bay-hero::before { width: 220px; height: 220px; top: 40px; right: 13%; z-index: -2; }
+.bay-hero::before { width: 220px; height: 220px; top: calc(var(--header-h) + 40px); right: 13%; z-index: -2; }
 .bay-hero::after { display: none; }
 @media (max-width: 700px) {
   .bay-water { mask-image: linear-gradient(90deg, transparent, #00000028 30%, #000000ad 72%, #000); opacity: .8; }
   // In the top corner, above the title, so the sun never crosses the lettering.
-  .bay-hero::before { width: 150px; height: 150px; right: -40px; top: 22px; }
+  .bay-hero::before { width: 150px; height: 150px; right: -40px; top: calc(var(--header-h) + 14px); }
 }
 @media print { .bay-water { display: none; } }
 
@@ -125,7 +155,7 @@
 /* The book's name on the left, its navigation on the right; the author link lives in the footer. */
 .site-header { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2rem; }
 .header-nav { justify-self: end; }
-.book-name { display: block; font: 1.5rem/1.4 var(--serif); }
+.book-name { display: block; width: fit-content; justify-self: start; font: 1.5rem/1.4 var(--serif); }
 .author-brand { display: inline-flex; align-items: center; gap: .6rem; width: fit-content; font: 600 1.6rem/1 var(--sans); text-decoration: none; }
 .site-footer { position: relative; isolation: isolate; overflow: hidden; padding: 55px 8% 30px; border-top: 2px solid #a6bbaa; background: radial-gradient(ellipse at 0% 100%, #b8a27318, transparent 55%), radial-gradient(ellipse at 100% 100%, #80c5bd12, transparent 55%), #263d38; }
 .home-page .site-footer { padding-top: 50px; }
@@ -155,10 +185,13 @@
 @media (max-width: 760px) {
   /* One row on phones: the book's name, the language, and the reading settings. Contents, About, and the
      continuous edition stay one tap away in the footer and at the top of every chapter. */
-  .site-header { grid-template-columns: 1fr auto; min-height: 60px; padding: 0 5%; gap: 12px; }
+  :root { --header-h: 60px; }
+  .site-header { grid-template-columns: 1fr auto auto; min-height: var(--header-h); padding: 0 5%; gap: 8px; }
+  .home-page .bay-hero { padding-top: calc(var(--header-h) + 42px); }
   .book-name { font-size: 1.15rem; }
   .header-nav { grid-column: 2; grid-row: 1; gap: .9rem; font-size: .72rem; }
-  .header-nav > a { display: none; }
+  .header-nav > a, .header-nav .language-menu { display: none; }
+  .header-menu { display: block; grid-column: 3; grid-row: 1; }
   .header-nav .settings summary { padding: .35rem .2rem; }
   .footer-compact { grid-template-columns: 1fr; gap: 28px; padding: 35px 0 32px; }
   .footer-links { flex-direction: row; flex-wrap: wrap; gap: .7rem 1.4rem; }
