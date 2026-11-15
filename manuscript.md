@@ -2,7 +2,7 @@
 
 by Raffael Schneider
 
-*First manuscript*
+*Second manuscript*
 
 ## Before the shore
 
@@ -36,7 +36,7 @@ A house needs a roof, not a ceiling in every room. Peace requires few agreements
 
 ### 4
 
-The quiet of a house is kept by someone's labour. Before you call it peaceful, ask who swallows a grievance, who always yields, who has stopped expecting to be asked. Those who enjoy the calm rarely hear the work beneath it. Count their answers first.
+Every calm is kept by someone's labour. Before you call a place peaceful, ask who swallows a grievance, who always yields, who has stopped expecting to be asked. Those who enjoy the calm rarely hear the work beneath it. Count their answers first.
 
 ### 5
 
@@ -44,7 +44,7 @@ Answer the knock, and no one needs to break the door. Hear a small grievance whi
 
 ### 6
 
-No roof keeps out every storm; a good house knows where the water comes in. You cannot promise that no one will cause harm. You can arrange for harm to be noticed, interrupted, and answered. Much suffering begins when people defend a house as perfect against those inside it who say the roof leaks.
+No ship stays dry in every storm; a good crew knows where it leaks. You cannot promise that no one will cause harm. You can arrange for harm to be noticed, interrupted, and answered. Much suffering begins when people defend a ship as watertight against the crew who say it is taking water.
 
 ### 7
 
@@ -210,7 +210,7 @@ A gift ends where the receiver's freedom begins. If you expect repayment, name t
 
 ### 5
 
-Two thirsty people at one well need a timetable before a sword. Before you fight over a shortage, ask what makes the thing scarce: a tool can be shared at different hours, a skill taught, waste reduced. Some limits will remain. Meet them honestly and on fair terms, and do not promise an abundance whose cost falls on someone else.
+Two thirsty travellers at one spring need a timetable before a sword. Before you fight over a shortage, ask what makes the thing scarce: a tool can be shared at different hours, a skill taught, waste reduced. Some limits will remain. Meet them honestly and on fair terms, and do not promise an abundance whose cost falls on someone else.
 
 ### 6
 

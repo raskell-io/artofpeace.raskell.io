@@ -8,11 +8,11 @@
     <p>{{ t | get(key="I work with computers and build things. Those habits inform these pages: preparing for mistakes, keeping a failure from spreading, sharing what is useful, and making repair possible.") }}</p>
     <p>{{ t | get(key="The peace I seek leaves people free to disagree. It protects independent thought and makes room for the outlier, while asking us to respect one another's boundaries and resist coercion.") }}</p>
     <h2>{{ t | get(key="The author") }}</h2>
-    <p>{{ t | get(key="I am Raffael Schneider. Raskell is my tech and development blog and web presence; I write this book under my own name.") }}</p>
+    <p>{{ t | get(key="I am Raffael Schneider. I write about technology and the things I build at Raskell; this book is published under my own name.") }}</p>
     <h2>{{ t | get(key="The form") }}</h2>
     <p>{{ t | get(key="The book brings together the brevity and strategic attention I admire in Sun Tzu's <em>The Art of War</em> with the warmth and imagery I love in Kahlil Gibran's <em>The Prophet</em>. Its thirteen chapters contain 104 original passages.") | safe }}</p>
     <h2>{{ t | get(key="This manuscript") }}</h2>
-    <p>{{ t | get(key="This is a first manuscript, developed with AI assistance from my ideas and conversations. It remains open to revision. These passages are principles to examine and practise; their application asks for judgment.") }}</p>
+    <p>{{ t | get(key="I drafted the prose with AI, but the ideas, the experiences, and every nudge along the way are mine. The book remains open to revision. Its passages are principles to examine and practise; applying them asks for judgment.") }}</p>
     {% set read_url = get_url(path=locale_prefix ~ 'read/', trailing_slash=true) %}{% set copy_url = get_url(path=locale_prefix ~ 'book.md') %}
     <p>{{ t | get(key="Book download note") | replace(from="{read}", to=read_url) | replace(from="{copy}", to=copy_url) | safe }}</p>
     <h2>{{ t | get(key='Translations') }}</h2>
